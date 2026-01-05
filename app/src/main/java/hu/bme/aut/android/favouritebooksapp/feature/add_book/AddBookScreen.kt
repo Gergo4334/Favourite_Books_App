@@ -5,17 +5,20 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.Add
-import androidx.compose.material.icons.filled.Create
-import androidx.compose.material.icons.filled.DateRange
-import androidx.compose.material.icons.filled.Person
+import androidx.compose.material.icons.filled.Book
+import androidx.compose.material.icons.filled.Description
+import androidx.compose.material.icons.filled.Event
+import androidx.compose.material.icons.filled.Group
+import androidx.compose.material.icons.filled.Image
+import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -165,7 +168,7 @@ fun AddBookScreenContent(
                             error = state.errors[Field.TITLE],
                             leadingIcon = {
                                 Icon(
-                                    imageVector = Icons.Default.Create,
+                                    imageVector = Icons.Default.Book,
                                     contentDescription = null
                                 )
                             }
@@ -185,7 +188,7 @@ fun AddBookScreenContent(
                             error = state.errors[Field.IMAGE_URL],
                             leadingIcon = {
                                 Icon(
-                                    imageVector = Icons.Default.Star,
+                                    imageVector = Icons.Default.Image,
                                     contentDescription = null
                                 )
                             }
@@ -207,7 +210,7 @@ fun AddBookScreenContent(
                             supportingText = stringResource(R.string.add_book_dialog_comma_separated_hint),
                             leadingIcon = {
                                 Icon(
-                                    imageVector = Icons.Default.Person,
+                                    imageVector = Icons.Default.Group,
                                     contentDescription = null
                                 )
                             }
@@ -229,7 +232,7 @@ fun AddBookScreenContent(
                             supportingText = stringResource(R.string.add_book_dialog_comma_separated_hint),
                             leadingIcon = {
                                 Icon(
-                                    imageVector = Icons.Default.Star,
+                                    imageVector = Icons.Default.Language,
                                     contentDescription = null
                                 )
                             }
@@ -249,7 +252,7 @@ fun AddBookScreenContent(
                             error = state.errors[Field.DESCRIPTION],
                             leadingIcon = {
                                 Icon(
-                                    imageVector = Icons.Default.Star,
+                                    imageVector = Icons.Default.Description,
                                     contentDescription = null
                                 )
                             }
@@ -270,7 +273,7 @@ fun AddBookScreenContent(
                             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
                             leadingIcon = {
                                 Icon(
-                                    imageVector = Icons.Default.DateRange,
+                                    imageVector = Icons.Default.Event,
                                     contentDescription = null
                                 )
                             }
@@ -312,7 +315,7 @@ fun AddBookScreenContent(
                             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
                             leadingIcon = {
                                 Icon(
-                                    imageVector = Icons.Default.Star,
+                                    imageVector = Icons.AutoMirrored.Filled.MenuBook,
                                     contentDescription = null
                                 )
                             }
