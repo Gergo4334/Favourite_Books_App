@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">FavouriteBooksApp</string>
+    <string name="unexpected_error">Something went wrong, please try again later!</string>
+    <string name="search_placeholder">Search</string>
+    <string name="search_clear">Clear search text.</string>
+    <string name="all_book_tab">All books</string>
+    <string name="favourites_book_tab">Favourites</string>
+    <string name="search_result_empty">Oops, there are no books matching your criteria.</string>
+    <string name="favourite_books_empty">You don\'t have any favourite books yet.</string>
+    <string name="book_details_rating">Rating</string>
+    <string name="book_details_cover">Book cover</string>
+    <string name="book_details_pages">Pages</string>
+    <string name="book_details_languages">Languages</string>
+    <string name="book_details_published">Publishing year</string>
+    <string name="book_details_synopsis">Synopsis</string>
+    <string name="book_details_description_unavailable">Description not available.</string>
+    <string name="book_details_back">Navigate back</string>
+    <string name="book_details_add_favoutire">Mark as favourite.</string>
+    <string name="book_details_remove_favourite">Remove from favourites.</string>
+    <string name="book_details_error">There was an error loading the description of the book. Please try again later!</string>
+    <string name="add_book_to_favourites">Add book to favourites</string>
+    <string name="add_book_dialog_book_title">Title</string>
+    <string name="add_book_dialog_image_url">Image URL</string>
+    <string name="add_book_dialog_comma_separated_hint">Separate values using comma (,)</string>
+    <string name="add_book_dialog_languages">Languages</string>
+    <string name="add_book_dialog_authors">Authors</string>
+    <string name="add_book_dialog_publish_year">Publish year</string>
+    <string name="add_book_dialog_rating">Rating</string>
+    <string name="add_book_dialog_pages">Number of pages</string>
+    <string name="add_book_dialog_book_description">Description</string>
+    <string name="add_book_dialog_confirm_button">Save</string>
+    <string name="add_book_dialog_cancel_button">Cancel</string>
+    <string name="add_book_failed_save_title">Save failed</string>
+    <string name="add_book_failed_save_message">Something went wrong while saving the book. Please try again later!</string>
+</resources>
